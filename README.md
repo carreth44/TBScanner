@@ -6,6 +6,12 @@ geocaching.com.
 
 👉 **https://carreth44.github.io/TBScanner/**
 
+<p align="center">
+  <img src="captures/capture-accueil.jpg" width="30%" alt="Visée caméra">
+  <img src="captures/capture-camera.jpg" width="30%" alt="Code lu, TB dans le sac">
+  <img src="captures/capture-sac.jpg" width="30%" alt="Mon sac">
+</p>
+
 ## Installation (Android, Chrome)
 
 1. Ouvrir le lien ci-dessus dans Chrome, de préférence en Wi-Fi : le moteur de lecture (~30 Mo) est
