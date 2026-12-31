@@ -45,6 +45,11 @@ geocaching.com.
 Tout reste sur le téléphone : les photos sont lues localement et les codes ne sont enregistrés que dans
 l'appli. Rien n'est envoyé sur un serveur. Rien n'est logué automatiquement sur geocaching.com.
 
+## Licence
+
+Code sous licence [MIT](LICENSE) : libre de l'utiliser, le modifier et le partager, en gardant la mention
+de l'auteur.
+
 ## Crédits
 
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) (modèles PP-OCRv4) — Apache 2.0
